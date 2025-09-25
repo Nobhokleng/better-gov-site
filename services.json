@@ -1,0 +1,124 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Birth Certificate",
+      "description": "Apply for official birth certificate registration",
+      "icon": "fa-baby",
+      "iconColor": "bg-pink-500",
+      "category": "Civil Registration",
+      "location": "Ministry of Interior",
+      "address": "275 Norodom Boulevard, Phnom Penh",
+      "mapsUrl": "https://maps.google.com?q=Ministry+of+Interior+275+Norodom+Boulevard+Phnom+Penh",
+      "requirements": [
+        "Original birth document from hospital",
+        "Parents' identification documents",
+        "Marriage certificate (if applicable)",
+        "Two passport photos"
+      ],
+      "process": "Visit the civil registration office with required documents. Processing time is typically 3-5 business days.",
+      "fees": "$2 for standard processing, $5 for express processing",
+      "hours": "Monday-Friday: 8:00 AM - 4:00 PM"
+    },
+    {
+      "id": 2,
+      "title": "Passport Application",
+      "description": "Apply for or renew your Cambodian passport",
+      "icon": "fa-passport",
+      "iconColor": "bg-blue-500",
+      "category": "Immigration Services",
+      "location": "Ministry of Foreign Affairs",
+      "address": "161 Sisowath Quay, Phnom Penh",
+      "mapsUrl": "https://maps.google.com?q=Ministry+of+Foreign+Affairs+161+Sisowath+Quay+Phnom+Penh",
+      "requirements": [
+        "Birth certificate",
+        "National ID card",
+        "Two passport photos",
+        "Application form"
+      ],
+      "process": "Complete application form, submit documents, pay fees. Processing time is 15-20 business days for regular service.",
+      "fees": "$45 for 5-year passport, $80 for 10-year passport",
+      "hours": "Monday-Friday: 7:30 AM - 3:30 PM"
+    },
+    {
+      "id": 3,
+      "title": "Business License",
+      "description": "Register your business and obtain operating license",
+      "icon": "fa-briefcase",
+      "iconColor": "bg-green-500",
+      "category": "Business Services",
+      "location": "Ministry of Commerce",
+      "address": "20A Norodom Boulevard, Phnom Penh",
+      "mapsUrl": "https://maps.google.com?q=Ministry+of+Commerce+20A+Norodom+Boulevard+Phnom+Penh",
+      "requirements": [
+        "Business registration application",
+        "Company memorandum and articles",
+        "Proof of registered address",
+        "Director identification documents"
+      ],
+      "process": "Submit application with required documents, pay registration fees. Approval process takes 7-14 business days.",
+      "fees": "$50 registration fee + $20 annual license fee",
+      "hours": "Monday-Friday: 8:00 AM - 5:00 PM"
+    },
+    {
+      "id": 4,
+      "title": "Driver's License",
+      "description": "Apply for or renew your driving license",
+      "icon": "fa-car",
+      "iconColor": "bg-orange-500",
+      "category": "Transportation",
+      "location": "Department of Public Works and Transport",
+      "address": "106 Norodom Boulevard, Phnom Penh",
+      "mapsUrl": "https://maps.google.com?q=Department+of+Public+Works+Transport+106+Norodom+Boulevard+Phnom+Penh",
+      "requirements": [
+        "Medical certificate",
+        "National ID card",
+        "Two passport photos",
+        "Driving test results (for new applicants)"
+      ],
+      "process": "Take written and practical driving tests, submit documents, pay fees. License issued same day upon successful completion.",
+      "fees": "$10 for motorcycle license, $25 for car license",
+      "hours": "Monday-Saturday: 7:00 AM - 4:00 PM"
+    },
+    {
+      "id": 5,
+      "title": "Marriage Certificate",
+      "description": "Register your marriage and obtain official certificate",
+      "icon": "fa-heart",
+      "iconColor": "bg-red-500",
+      "category": "Civil Registration",
+      "location": "Commune Office",
+      "address": "Local Commune/Sangkat Office",
+      "mapsUrl": "https://maps.google.com?q=Commune+Office+Phnom+Penh",
+      "requirements": [
+        "Birth certificates of both parties",
+        "National ID cards",
+        "Certificate of no impediment",
+        "Two witnesses with ID"
+      ],
+      "process": "Both parties must appear with witnesses, complete registration form, pay fees. Certificate issued immediately.",
+      "fees": "$5 registration fee",
+      "hours": "Monday-Friday: 8:00 AM - 11:30 AM, 2:00 PM - 4:30 PM"
+    },
+    {
+      "id": 6,
+      "title": "Property Title",
+      "description": "Register property ownership and obtain land title",
+      "icon": "fa-home",
+      "iconColor": "bg-purple-500",
+      "category": "Land Services",
+      "location": "Ministry of Land Management",
+      "address": "47 Preah Monivong Boulevard, Phnom Penh",
+      "mapsUrl": "https://maps.google.com?q=Ministry+of+Land+Management+47+Preah+Monivong+Boulevard+Phnom+Penh",
+      "requirements": [
+        "Property survey documents",
+        "Purchase agreement",
+        "Tax clearance certificate",
+        "National ID card"
+      ],
+      "process": "Submit application with survey documents, undergo property verification, pay registration fees. Processing takes 30-45 days.",
+      "fees": "4% of property value + $200 processing fee",
+      "hours": "Monday-Friday: 8:00 AM - 4:00 PM"
+    }
+  ]
+}
