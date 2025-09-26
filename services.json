@@ -10,6 +10,7 @@
       "location": "Ministry of Interior",
       "address": "275 Norodom Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Interior+275+Norodom+Boulevard+Phnom+Penh",
+      "phone": "+855 23 212 705",
       "requirements": [
         "Original birth document from hospital",
         "Parents' identification documents",
@@ -30,6 +31,7 @@
       "location": "Ministry of Foreign Affairs",
       "address": "161 Sisowath Quay, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Foreign+Affairs+161+Sisowath+Quay+Phnom+Penh",
+      "phone": "+855 23 216 944",
       "requirements": [
         "Birth certificate",
         "National ID card",
@@ -50,6 +52,7 @@
       "location": "Ministry of Commerce",
       "address": "20A Norodom Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Commerce+20A+Norodom+Boulevard+Phnom+Penh",
+      "phone": "+855 23 213 956",
       "requirements": [
         "Business registration application",
         "Company memorandum and articles",
