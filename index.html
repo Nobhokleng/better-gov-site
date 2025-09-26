@@ -3,37 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>រដ្ឋាភិបាលប្រសើរ កម្ពុជា | BetterGov Cambodia</title>
+    <title>BetterGov Cambodia</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- ============================================ -->
+    <!-- SECTION: CSS STYLES                         -->
+    <!-- ============================================ -->
     <style>
+        /* ==================== FONT IMPORTS ==================== */
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap');
 
+        /* ==================== ROOT VARIABLES ==================== */
         :root {
-            --color-primary: #1D4ED8;        /* Royal Blue */
-            --color-secondary: #10B981;      /* Emerald Green */
-            --color-accent: #F97316;         /* Bright Orange */
-            --color-neutral-light: #F3F4F6;  /* Light Gray */
-            --color-neutral-dark: #111827;   /* Charcoal */
+            /* Primary Color Palette */
+            --color-primary: #1D4ED8;        /* Royal Blue - Main brand color */
+            --color-secondary: #10B981;      /* Emerald Green - Success states */
+            --color-accent: #F97316;         /* Bright Orange - Call to action */
+
+            /* Neutral Colors */
+            --color-neutral-light: #F3F4F6;  /* Light Gray - Background */
+            --color-neutral-dark: #111827;   /* Charcoal - Text */
             --color-white: #FFFFFF;
+
+            /* Gray Scale */
             --color-gray-50: #F9FAFB;
             --color-gray-100: #F3F4F6;
             --color-gray-600: #4B5563;
             --color-gray-800: #1F2937;
         }
 
+        /* ==================== BASE TYPOGRAPHY ==================== */
         body {
             font-family: 'Noto Sans', 'Noto Sans Khmer', sans-serif;
             background-color: var(--color-gray-50);
             color: var(--color-neutral-dark);
         }
 
+        /* Heading Typography */
         h1, h2, h3, h4, h5, h6 {
             font-family: 'Montserrat', sans-serif;
             font-weight: 700;
         }
+
+        /* Language-Specific Typography */
         .lang-km {
             font-family: 'Noto Sans Khmer', sans-serif;
         }
@@ -41,6 +55,7 @@
             font-family: 'Noto Sans', sans-serif;
         }
 
+        /* Brand Typography */
         .brand-title {
             font-family: 'Montserrat', sans-serif;
             font-weight: 800;
@@ -55,10 +70,13 @@
             margin-top: -4px;
         }
 
+        /* ==================== LAYOUT STYLES ==================== */
         .header-gradient {
             background: linear-gradient(135deg, var(--color-primary) 0%, #2563eb 100%);
         }
 
+        /* ==================== COMPONENT STYLES ==================== */
+        /* Language Switcher Component */
         .language-switch {
             position: relative;
             display: inline-flex;
@@ -86,6 +104,7 @@
         .language-switch button:hover:not(.active) {
             background: rgba(255, 255, 255, 0.1);
         }
+        /* Scrollable List Component */
         .scrollable-list {
             max-height: calc(100vh - 200px);
             overflow-y: auto;
@@ -95,6 +114,7 @@
         .scrollable-list::-webkit-scrollbar {
             display: none;
         }
+        /* Service Card Components */
         .card-icon {
             color: white;
             padding: 0.5rem;
@@ -106,11 +126,7 @@
             width: 40px;
             height: 40px;
         }
-        #map {
-            width: 100%;
-            height: 300px;
-            border-radius: 0.75rem;
-        }
+
         .service-card {
             transition: all 0.3s ease;
             transform: translateY(0);
@@ -121,16 +137,19 @@
             border-color: var(--color-primary);
             box-shadow: 0 10px 25px rgba(29, 78, 216, 0.1);
         }
-        .line-clamp-2 {
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
+
+        /* Map Component */
+        #map {
+            width: 100%;
+            height: 300px;
+            border-radius: 0.75rem;
         }
+        /* Modal Components */
         .modal-backdrop {
             backdrop-filter: blur(4px);
         }
 
+        /* Button Components */
         .btn-primary {
             background: var(--color-primary);
             color: var(--color-white);
@@ -150,6 +169,7 @@
             background: #ea580c;
         }
 
+        /* Text Color Utilities */
         .text-primary {
             color: var(--color-primary);
         }
@@ -160,34 +180,45 @@
             color: var(--color-accent);
         }
 
+        /* Hero Icon Styles */
         .hero-icon {
             background: linear-gradient(135deg, var(--color-primary) 0%, #2563eb 100%);
         }
-        
+
         .hero-icon-outer {
             color: white;
         }
-        
+
         .hero-icon-inner-1 {
             color: var(--color-secondary);
         }
-        
+
         .hero-icon-inner-2 {
             color: var(--color-accent);
         }
-        
+
         .hero-icon-inner-3 {
             color: white;
         }
-        
+
         .hero-icon-inner-4 {
             color: var(--color-secondary);
         }
 
+        /* Badge Components */
         .category-badge {
             background-color: rgba(29, 78, 216, 0.1);
             color: var(--color-primary);
         }
+        /* ==================== UTILITY CLASSES ==================== */
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
         @media (max-width: 768px) {
             .service-card {
                 margin-bottom: 1rem;
@@ -199,8 +230,13 @@
         }
     </style>
 </head>
+
+<!-- ============================================ -->
+<!-- SECTION: HTML STRUCTURE                     -->
+<!-- ============================================ -->
 <body class="bg-gray-100 min-h-screen flex flex-col items-center">
-    <header class="w-full header-gradient text-white shadow-lg p-6">
+    <!-- =============== HEADER =============== -->
+    <header class="w-full header-gradient text-white shadow-lg p-6" role="banner" aria-label="Site header">
         <div class="max-w-5xl mx-auto flex items-center justify-between">
             <div class="flex items-center gap-3">
                 <div class="flex items-center justify-center w-10 h-10 bg-white bg-opacity-20 rounded-lg">
@@ -217,10 +253,10 @@
                 </div>
             </div>
             <div class="flex items-center gap-6">
-                <nav class="hidden md:flex gap-6 text-sm font-medium">
-                    <a href="#services" class="hover:text-secondary transition-colors" data-km="សេវាកម្ម" data-en="Services">សេវាកម្ម</a>
-                    <a href="#about" class="hover:text-secondary transition-colors" data-km="អំពីយើង" data-en="About">អំពីយើង</a>
-                    <a href="#contact" class="hover:text-secondary transition-colors" data-km="ទំនាក់ទំនង" data-en="Contact">ទំនាក់ទំនង</a>
+                <nav class="hidden md:flex gap-6 text-sm font-medium" role="navigation" aria-label="Main navigation">
+                    <a href="#services" class="hover:text-secondary transition-colors" data-km="សេវាកម្ម" data-en="Services"></a>
+                    <a href="#about" class="hover:text-secondary transition-colors" data-km="អំពីយើង" data-en="About"></a>
+                    <a href="#contact" class="hover:text-secondary transition-colors" data-km="ទំនាក់ទំនង" data-en="Contact"></a>
                 </nav>
                 <div class="language-switch">
                     <button id="btn-km" class="active" onclick="switchLanguage('km')">ខ្មែរ</button>
@@ -230,22 +266,19 @@
         </div>
     </header>
 
-    <main class="w-full max-w-5xl mx-auto p-6 flex-1">
+    <!-- =============== MAIN CONTENT =============== -->
+    <main class="w-full max-w-5xl mx-auto p-6 flex-1" role="main" aria-label="Main content">
         <!-- Hero Section -->
         <section class="text-center py-12">
             <div class="w-24 h-24 rounded-full hero-icon flex items-center justify-center mx-auto mb-8 shadow-lg relative">
                 <i class="fas fa-landmark text-white text-3xl"></i>
             </div>
-            <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-4" style="color: #111827;" data-km="ប្រើប្រាស់សេវាកម្មរដ្ឋាភិបាលនៅជិតអ្នក" data-en="Access Government Services Near You">
-                ប្រើប្រាស់សេវាកម្មរដ្ឋាភិបាលនៅជិតអ្នក
-            </h2>
-            <p class="mt-4 max-w-3xl mx-auto text-lg leading-relaxed" style="color: #4B5563;" data-km="រកសេវាកម្មរដ្ឋាភិបាលដែលអ្នកត្រូវការបានយ៉ាងរហ័ស និងងាយស្រួល ពីទីតាំងរបស់អ្នក។" data-en="Find the government service you need quickly and easily, right from your location.">
-                រកសេវាកម្មរដ្ឋាភិបាលដែលអ្នកត្រូវការបានយ៉ាងរហ័ស និងងាយស្រួល ពីទីតាំងរបស់អ្នក។
-            </p>
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-4" style="color: #111827;" data-km="ចូលមើលសេវារដ្ឋាភិបាលដែលនៅជិតលោកអ្នក" data-en="Access Government Services Near You"></h2>
+            <p class="mt-4 max-w-3xl mx-auto text-lg leading-relaxed" style="color: #4B5563;" data-km="ស្វែងរកសេវា និងការិយាល័យដែលអ្នកត្រូវការ លឿន និងងាយស្រួល ពីទីតាំងរបស់អ្នកផ្ទាល់។" data-en="Find the service and office you need quickly and easily, right from your location."></p>
         </section>
 
         <!-- Search & Services -->
-        <section id="services" class="bg-white p-6 rounded-2xl shadow-md">
+        <section id="services" class="bg-white p-6 rounded-2xl shadow-md" role="search" aria-label="Service search and results">
             <!-- Search Input -->
             <div class="mb-8 relative">
                 <input type="text" id="searchInput" placeholder="ស្វែងរកសេវាកម្ម..." data-placeholder-km="ស្វែងរកសេវាកម្ម..." data-placeholder-en="Search for a service..." class="w-full p-4 pl-12 rounded-full border-2 border-gray-200 text-lg transition-all shadow-sm" style="color: #111827; border-color: #E5E7EB;" onfocus="this.style.borderColor='#1D4ED8'; this.style.boxShadow='0 0 0 3px rgba(29, 78, 216, 0.1)'" onblur="this.style.borderColor='#E5E7EB'; this.style.boxShadow='none'">
@@ -253,28 +286,24 @@
             </div>
 
             <!-- Services List -->
-            <div id="servicesContainer" class="space-y-4"></div>
+            <div id="servicesContainer" class="space-y-4" role="region" aria-label="Services list" aria-live="polite"></div>
 
             <!-- Load More Button -->
             <div id="loadMoreContainer" class="text-center mt-8">
-                <button id="loadMoreBtn" class="font-semibold py-3 px-8 rounded-full shadow-lg transition-all disabled:cursor-not-allowed" style="background-color: #1D4ED8; color: #FFFFFF;" onmouseover="if(!this.disabled) { this.style.backgroundColor='#1e40af'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 4px 12px rgba(29, 78, 216, 0.3)'; }" onmouseout="if(!this.disabled) { this.style.backgroundColor='#1D4ED8'; this.style.transform='none'; this.style.boxShadow=''; }" data-km="ផ្ទុកសេវាកម្មបន្ថែម" data-en="Load More Services">
-                    ផ្ទុកសេវាកម្មបន្ថែម
-                </button>
+                <button id="loadMoreBtn" class="font-semibold py-3 px-8 rounded-full shadow-lg transition-all disabled:cursor-not-allowed" style="background-color: #1D4ED8; color: #FFFFFF;" onmouseover="if(!this.disabled) { this.style.backgroundColor='#1e40af'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 4px 12px rgba(29, 78, 216, 0.3)'; }" onmouseout="if(!this.disabled) { this.style.backgroundColor='#1D4ED8'; this.style.transform='none'; this.style.boxShadow=''; }" data-km="ផ្ទុកសេវាកម្មបន្ថែម" data-en="Load More Services"></button>
             </div>
         </section>
 
         <!-- About Section -->
         <section id="about" class="mt-20 text-center">
-            <h3 class="text-3xl md:text-4xl font-bold mb-6" style="color: #111827;" data-km="អំពី BetterGov Cambodia" data-en="About BetterGov Cambodia">អំពី BetterGov Cambodia</h3>
-            <p class="max-w-4xl mx-auto text-lg leading-relaxed" style="color: #4B5563;" data-km="BetterGov Cambodia គឺជាគំនិតផ្តួចផ្តើម ដើម្បីជួយពលរដ្ឋឱ្យអាចរក យល់ និងចូលប្រើសេវាសាធារណៈបានយ៉ាងងាយស្រួល។ ជាមួយនឹងការកំណត់ទីតាំង និងការស្វែងរកឆ្លាតវៃ យើងណែនាំអ្នកទៅកាន់សេវាកម្មដែលនៅជិត និងសំខាន់បំផុត។" data-en="BetterGov Cambodia is an initiative to help citizens easily find, understand, and access public services. With geolocation and smart search, we guide you to the nearest and most relevant services.">
-                BetterGov Cambodia គឺជាគំនិតផ្តួចផ្តើម ដើម្បីជួយពលរដ្ឋឱ្យអាចរក យល់ និងចូលប្រើសេវាសាធារណៈបានយ៉ាងងាយស្រួល។ ជាមួយនឹងការកំណត់ទីតាំង និងការស្វែងរកឆ្លាតវៃ យើងណែនាំអ្នកទៅកាន់សេវាកម្មដែលនៅជិត និងសំខាន់បំផុត។
-            </p>
+            <h3 class="text-3xl md:text-4xl font-bold mb-6" style="color: #111827;" data-km="អំពី BetterGov Cambodia" data-en="About BetterGov Cambodia"></h3>
+            <p class="max-w-4xl mx-auto text-lg leading-relaxed" style="color: #4B5563;" data-km="BetterGov Cambodia គឺជាគំនិតផ្តួចផ្តើម ដើម្បីជួយពលរដ្ឋឱ្យអាចរក យល់ និងចូលប្រើសេវាសាធារណៈបានយ៉ាងងាយស្រួល។ ជាមួយនឹងការកំណត់ទីតាំង និងការស្វែងរកឆ្លាតវៃ យើងណែនាំអ្នកទៅកាន់សេវាកម្មដែលនៅជិត និងសំខាន់បំផុត។" data-en="BetterGov Cambodia is an initiative to help citizens easily find, understand, and access public services. With geolocation and smart search, we guide you to the nearest and most relevant services."></p>
         </section>
 
         <!-- Contact Section -->
         <section id="contact" class="mt-20 p-8 rounded-2xl text-center shadow-lg border border-gray-100" style="background: linear-gradient(to right, #F3F4F6, #FFFFFF);">
-            <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #111827;" data-km="ទំនាក់ទំនងមកកាន់យើង" data-en="Get in Touch">ទំនាក់ទំនងមកកាន់យើង</h3>
-            <p class="mb-8 text-lg" style="color: #4B5563;" data-km="មានសំណួរ ឬអនុសាសន៍មែនទេ? ទាក់ទងមកកាន់យើងគ្រប់ពេលវេលា។" data-en="Have questions or suggestions? Reach out to us anytime.">មានសំណួរ ឬអនុសាសន៍មែនទេ? ទាក់ទងមកកាន់យើងគ្រប់ពេលវេលា។</p>
+            <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #111827;" data-km="ទំនាក់ទំនងមកកាន់យើង" data-en="Get in Touch"></h3>
+            <p class="mb-8 text-lg" style="color: #4B5563;" data-km="មានសំណួរ ឬយោបល់ទេ? សូមទាក់ទងមកយើងខ្ញុំគ្រប់ពេល។" data-en="Have questions or suggestions? Reach out to us anytime."></p>
             <div class="flex flex-row justify-center gap-6 md:gap-8 flex-wrap">
                 <a href="mailto:info@bettergov.kh" class="flex items-center gap-3 transition-colors text-lg font-medium" style="color: #1D4ED8;" onmouseover="this.style.color='#F97316'" onmouseout="this.style.color='#1D4ED8'">
                     <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background-color: rgba(29, 78, 216, 0.1);">
@@ -292,8 +321,8 @@
         </section>
     </main>
 
-    <!-- Footer Option 4: Horizontal Layout -->
-    <footer class="w-full py-8 mt-20 border-t" style="border-color: #E5E7EB;">
+    <!-- =============== FOOTER =============== -->
+    <footer class="w-full py-8 mt-20 border-t" style="border-color: #E5E7EB;" role="contentinfo" aria-label="Site footer">
         <div class="max-w-5xl mx-auto px-6">
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <!-- Brand Section (Left) -->
@@ -314,21 +343,22 @@
 
                 <!-- Copyright (Right) -->
                 <div class="text-sm font-medium" style="color: #6B7280; -webkit-font-smoothing: antialiased;">
-                    <span data-km="រក្សាសិទ្ធិ" data-en="&copy;">&copy;</span> <span id="year"></span> <span data-km="BetterGov Cambodia។ រក្សាសិទ្ធិគ្រប់យ៉ាង។" data-en="BetterGov Cambodia. All rights reserved.">BetterGov Cambodia។ រក្សាសិទ្ធិគ្រប់យ៉ាង។</span>
+                    <span data-km="&copy;" data-en="&copy;"></span> <span id="year"></span> <span data-km="BetterGov Cambodia. រក្សាសិទ្ធិគ្រប់យ៉ាង។" data-en="BetterGov Cambodia. All rights reserved."></span>
                 </div>
             </div>
         </div>
     </footer>
 
+    <!-- =============== MODALS =============== -->
     <!-- Service Detail Modal -->
-    <div id="serviceModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden modal-backdrop">
+    <div id="serviceModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalContent">
         <div class="flex items-center justify-center min-h-screen p-4">
-            <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-96 overflow-y-auto">
+            <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-96 overflow-y-auto" role="document">
                 <div class="p-6">
                     <div class="flex justify-between items-start mb-4">
                         <h2 id="modalTitle" class="text-2xl font-bold text-gray-800"></h2>
-                        <button id="closeModal" class="text-gray-400 hover:text-gray-600 transition-colors">
-                            <i class="fas fa-times text-xl"></i>
+                        <button id="closeModal" class="text-gray-400 hover:text-gray-600 transition-colors" aria-label="Close modal">
+                            <i class="fas fa-times text-xl" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div id="modalContent" class="text-gray-600 space-y-4"></div>
@@ -337,25 +367,68 @@
         </div>
     </div>
 
+    <!-- ============================================ -->
+    <!-- SECTION: JAVASCRIPT APPLICATION             -->
+    <!-- ============================================ -->
     <script>
-        // Service data - loaded from external JSON file
-        let services = [];
+        // ==================== GLOBAL STATE ====================
+        /**
+         * Application state variables
+         */
+        let services = [];                    // Complete services data from JSON
+        let filteredServices = [];           // Services after search filtering
+        let currentPage = 0;                 // Current pagination page
+        const servicesPerPage = 4;           // Number of services per page
+        let currentLanguage = 'km';          // Default language (Khmer)
 
-        let filteredServices = [];
-        let currentPage = 0;
-        const servicesPerPage = 4;
+        /**
+         * Cached DOM elements for performance optimization
+         */
+        let cachedElements = {};
 
-        // Language state
-        let currentLanguage = 'km'; // Default to Khmer
+        /**
+         * Search debouncing variables
+         */
+        let searchTimeout = null;
+        const SEARCH_DEBOUNCE_DELAY = 300; // milliseconds
 
-        // Initialize the page
+        // ==================== INITIALIZATION ====================
+        /**
+         * Initialize the application when DOM is loaded
+         * Sets up services, current year, and language display
+         */
         document.addEventListener('DOMContentLoaded', function() {
+            initializeDOMCache();
             loadServices();
-            document.getElementById('year').textContent = new Date().getFullYear();
+            cachedElements.yearElement.textContent = new Date().getFullYear();
             updateLanguageDisplay();
         });
 
-        // Load services from JSON file
+        /**
+         * Cache frequently accessed DOM elements for performance
+         */
+        function initializeDOMCache() {
+            cachedElements = {
+                servicesContainer: document.getElementById('servicesContainer'),
+                loadMoreContainer: document.getElementById('loadMoreContainer'),
+                loadMoreBtn: document.getElementById('loadMoreBtn'),
+                searchInput: document.getElementById('searchInput'),
+                serviceModal: document.getElementById('serviceModal'),
+                modalTitle: document.getElementById('modalTitle'),
+                modalContent: document.getElementById('modalContent'),
+                closeModal: document.getElementById('closeModal'),
+                yearElement: document.getElementById('year'),
+                btnKm: document.getElementById('btn-km'),
+                btnEn: document.getElementById('btn-en')
+            };
+        }
+
+        // ==================== DATA MANAGEMENT ====================
+        /**
+         * Load services data from external JSON file
+         * Handles loading states and error management
+         * @async
+         */
         async function loadServices() {
             try {
                 showLoadingState();
@@ -380,20 +453,27 @@
             }
         }
 
+        /**
+         * Display loading spinner while services are being fetched
+         * Shows bilingual loading message
+         */
         function showLoadingState() {
-            const container = document.getElementById('servicesContainer');
-            container.innerHTML = `
+            cachedElements.servicesContainer.innerHTML = `
                 <div class="text-center py-12 text-gray-500">
                     <i class="fas fa-spinner fa-spin text-4xl mb-4"></i>
                     <p class="text-lg">${currentLanguage === 'km' ? 'កំពុងផ្ទុកសេវាកម្ម...' : 'Loading services...'}</p>
                 </div>
             `;
-            document.getElementById('loadMoreContainer').style.display = 'none';
+            cachedElements.loadMoreContainer.style.display = 'none';
         }
 
+        /**
+         * Display error state when service loading fails
+         * Shows bilingual error message with retry button
+         * @param {string} errorMessage - The error message to display
+         */
         function showErrorState(errorMessage) {
-            const container = document.getElementById('servicesContainer');
-            container.innerHTML = `
+            cachedElements.servicesContainer.innerHTML = `
                 <div class="text-center py-12">
                     <div class="bg-red-50 border border-red-200 rounded-xl p-6 max-w-md mx-auto">
                         <i class="fas fa-exclamation-triangle text-red-500 text-4xl mb-4"></i>
@@ -406,31 +486,89 @@
                     </div>
                 </div>
             `;
-            document.getElementById('loadMoreContainer').style.display = 'none';
+            cachedElements.loadMoreContainer.style.display = 'none';
         }
 
+        /**
+         * Hide loading state (called when renderServices() displays content)
+         */
         function hideLoadingState() {
             // Loading state is cleared when renderServices() is called
         }
 
+        /**
+         * Set up all event listeners for the application
+         * Handles search, pagination, and modal interactions
+         */
         function setupEventListeners() {
             // Search functionality
-            document.getElementById('searchInput').addEventListener('input', handleSearch);
+            cachedElements.searchInput.addEventListener('input', handleSearch);
 
             // Load more button
-            document.getElementById('loadMoreBtn').addEventListener('click', loadMoreServices);
+            cachedElements.loadMoreBtn.addEventListener('click', loadMoreServices);
 
             // Modal controls
-            document.getElementById('closeModal').addEventListener('click', closeModal);
-            document.getElementById('serviceModal').addEventListener('click', function(e) {
+            cachedElements.closeModal.addEventListener('click', closeModal);
+            cachedElements.serviceModal.addEventListener('click', function(e) {
                 if (e.target === this) closeModal();
             });
 
+            // Accessibility: Focus management for modal
+            cachedElements.serviceModal.addEventListener('keydown', handleModalKeydown);
         }
 
+        /**
+         * Handle keyboard navigation in modal for accessibility
+         * @param {KeyboardEvent} e - Keyboard event
+         */
+        function handleModalKeydown(e) {
+            // Focus management for modal accessibility
+            if (e.key === 'Tab') {
+                const focusableElements = cachedElements.serviceModal.querySelectorAll(
+                    'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+                );
+                const firstFocusableElement = focusableElements[0];
+                const lastFocusableElement = focusableElements[focusableElements.length - 1];
+
+                if (e.shiftKey) {
+                    if (document.activeElement === firstFocusableElement) {
+                        lastFocusableElement.focus();
+                        e.preventDefault();
+                    }
+                } else {
+                    if (document.activeElement === lastFocusableElement) {
+                        firstFocusableElement.focus();
+                        e.preventDefault();
+                    }
+                }
+            }
+        }
+
+        // ==================== EVENT HANDLERS ====================
+        /**
+         * Handle search input changes with debouncing for performance
+         * Filters services based on title, description, and category
+         * @param {Event} e - Input event from search field
+         */
         function handleSearch(e) {
             const searchTerm = e.target.value.toLowerCase().trim();
 
+            // Clear previous timeout
+            if (searchTimeout) {
+                clearTimeout(searchTimeout);
+            }
+
+            // Debounce search to avoid excessive filtering
+            searchTimeout = setTimeout(() => {
+                performSearch(searchTerm);
+            }, SEARCH_DEBOUNCE_DELAY);
+        }
+
+        /**
+         * Perform the actual search filtering
+         * @param {string} searchTerm - The search term to filter by
+         */
+        function performSearch(searchTerm) {
             if (searchTerm === '') {
                 filteredServices = [...services];
             } else {
@@ -449,8 +587,13 @@
             renderServices();
         }
 
+        // ==================== UI RENDERING ====================
+        /**
+         * Render services list with pagination
+         * Updates the services container and load more button state
+         */
         function renderServices() {
-            const container = document.getElementById('servicesContainer');
+            const container = cachedElements.servicesContainer;
             const startIndex = 0;
             const endIndex = (currentPage + 1) * servicesPerPage;
             const servicesToShow = filteredServices.slice(startIndex, endIndex);
@@ -462,7 +605,7 @@
                         <p>${currentLanguage === 'km' ? 'រកមិនឃើញសេវាកម្មដែលត្រូវនឹងការស្វែងរករបស់អ្នក។' : 'No services found matching your search.'}</p>
                     </div>
                 `;
-                document.getElementById('loadMoreContainer').style.display = 'none';
+                cachedElements.loadMoreContainer.style.display = 'none';
                 return;
             }
 
@@ -506,8 +649,8 @@
 
             // Update load more button
             const hasMore = endIndex < filteredServices.length;
-            const loadMoreBtn = document.getElementById('loadMoreBtn');
-            const loadMoreContainer = document.getElementById('loadMoreContainer');
+            const loadMoreBtn = cachedElements.loadMoreBtn;
+            const loadMoreContainer = cachedElements.loadMoreContainer;
 
             if (hasMore) {
                 loadMoreContainer.style.display = 'block';
@@ -528,18 +671,26 @@
             }
         }
 
+        /**
+         * Load more services by incrementing the current page
+         * Triggered by "Load More" button click
+         */
         function loadMoreServices() {
             currentPage++;
             renderServices();
         }
 
+        /**
+         * Display detailed service information in modal
+         * @param {number} serviceId - ID of the service to display
+         */
         function showServiceDetail(serviceId) {
             const service = services.find(s => s.id === serviceId);
             if (!service) return;
 
-            document.getElementById('modalTitle').textContent = getLocalizedText(service.title);
+            cachedElements.modalTitle.textContent = getLocalizedText(service.title);
 
-            const modalContent = document.getElementById('modalContent');
+            const modalContent = cachedElements.modalContent;
             modalContent.innerHTML = `
                 <div class="flex items-center gap-3 mb-4">
                     <div class="card-icon ${service.iconColor}">
@@ -573,7 +724,7 @@
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
-                            <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'កម្រៃសេវា' : 'Fees'}</h4>
+                            <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ថ្លៃសេវា' : 'Fees'}</h4>
                             <p class="text-gray-600">${getLocalizedText(service.fees)}</p>
                         </div>
                         <div>
@@ -598,7 +749,7 @@
                             </div>
                         </div>
                         <div>
-                            <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'មកទៅការិយាល័យ' : 'Visit Office'}</h4>
+                            <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'អាសយដ្ឋាន' : 'Address'}</h4>
                             <div class="text-gray-600 space-y-2">
                                 <p><i class="fas fa-map-marker-alt mr-2"></i>${service.address}</p>
                                 <a href="${service.mapsUrl}" target="_blank" class="inline-flex items-center text-blue-600 hover:text-blue-700 text-sm font-medium transition-colors">
@@ -610,41 +761,68 @@
                 </div>
             `;
 
-            document.getElementById('serviceModal').classList.remove('hidden');
+            cachedElements.serviceModal.classList.remove('hidden');
             document.body.style.overflow = 'hidden';
+
+            // Focus management for accessibility
+            setTimeout(() => {
+                cachedElements.closeModal.focus();
+            }, 100);
         }
 
+        /**
+         * Close the service detail modal
+         * Restores body scroll and hides modal
+         */
         function closeModal() {
-            document.getElementById('serviceModal').classList.add('hidden');
+            cachedElements.serviceModal.classList.add('hidden');
             document.body.style.overflow = 'auto';
+
+            // Return focus to the previously focused element
+            const lastFocusedElement = document.querySelector('.service-card[data-focus-return="true"]');
+            if (lastFocusedElement) {
+                lastFocusedElement.focus();
+                lastFocusedElement.removeAttribute('data-focus-return');
+            }
         }
 
 
-        // Handle escape key to close modal
+        /**
+         * Handle escape key to close modal
+         * Global keyboard event listener
+         */
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 closeModal();
             }
         });
 
-        // Language switching functionality
+        // ==================== LANGUAGE SYSTEM ====================
+        /**
+         * Switch application language between Khmer and English
+         * Updates all UI elements and re-renders services
+         * @param {string} lang - Language code ('km' or 'en')
+         */
         function switchLanguage(lang) {
             currentLanguage = lang;
             updateLanguageDisplay();
             updateLanguageButtons();
 
             // Update search placeholder
-            const searchInput = document.getElementById('searchInput');
             if (lang === 'km') {
-                searchInput.placeholder = searchInput.dataset.placeholderKm;
+                cachedElements.searchInput.placeholder = cachedElements.searchInput.dataset.placeholderKm;
             } else {
-                searchInput.placeholder = searchInput.dataset.placeholderEn;
+                cachedElements.searchInput.placeholder = cachedElements.searchInput.dataset.placeholderEn;
             }
 
             // Re-render services to apply language changes
             renderServices();
         }
 
+        /**
+         * Update all UI elements with current language text
+         * Processes all elements with data-km and data-en attributes
+         */
         function updateLanguageDisplay() {
             // Update all elements with data-km and data-en attributes
             const elements = document.querySelectorAll('[data-km][data-en]');
@@ -657,20 +835,31 @@
             });
         }
 
+        /**
+         * Update language switch button states
+         * Highlights the active language button
+         */
         function updateLanguageButtons() {
-            const btnKm = document.getElementById('btn-km');
-            const btnEn = document.getElementById('btn-en');
-
-            btnKm.classList.toggle('active', currentLanguage === 'km');
-            btnEn.classList.toggle('active', currentLanguage === 'en');
+            cachedElements.btnKm.classList.toggle('active', currentLanguage === 'km');
+            cachedElements.btnEn.classList.toggle('active', currentLanguage === 'en');
         }
 
-        // Helper functions for localization
+        // ==================== UTILITY FUNCTIONS ====================
+        /**
+         * Get localized text based on current language
+         * @param {string|Object} textObj - String or object with language keys
+         * @returns {string} Localized text or fallback
+         */
         function getLocalizedText(textObj) {
             if (typeof textObj === 'string') return textObj;
             return textObj[currentLanguage] || textObj.en || textObj.km || '';
         }
 
+        /**
+         * Get localized array based on current language
+         * @param {Array|Object} arrayObj - Array or object with language keys
+         * @returns {Array} Localized array or fallback
+         */
         function getLocalizedArray(arrayObj) {
             if (Array.isArray(arrayObj)) return arrayObj;
             return arrayObj[currentLanguage] || arrayObj.en || arrayObj.km || [];

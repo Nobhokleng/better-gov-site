@@ -251,12 +251,12 @@
     {
       "id": 6,
       "title": {
-        "km": "បាត្រកម្មសិទ្ធិអចលនទ្រព្យ",
-        "en": "Property Title"
+        "km": "ប័ណ្ណកម្មសិទ្ធិអចលនទ្រព្យ",
+        "en": "Property Title Deed"
       },
       "description": {
-        "km": "ចុះបញ្ជីកម្មសិទ្ធិអចលនទ្រព្យ និងទទួលបានបាត្រដីធ្លី",
-        "en": "Register property ownership and obtain land title"
+        "km": "ចុះបញ្ជីកម្មសិទ្ធិអចលនទ្រព្យ និងទទួលបានប័ណ្ណកម្មសិទ្ធិដីធ្លី",
+        "en": "Register property ownership and obtain land title deed"
       },
       "icon": "fa-home",
       "iconColor": "bg-purple-500",
@@ -285,7 +285,7 @@
         ]
       },
       "process": {
-        "km": "ដាក់ពាក្យសុំជាមួយឯកសារស្ទង់មាត់ ការផ្ទៀងផ្ទាត់អចលនទ្រព្យ បង់ថ្លៃចុះបញ្ជី។ ដំណើរការត្រូវការ ៣០-៤៥ ថ្ងៃ។",
+        "km": "ដាក់ពាក្យស្នើសុំ (ភ្ជាប់ជាមួយឯកសារវាស់វែង), ឆ្លងកាត់ការផ្ទៀងផ្ទាត់អចលនទ្រព្យ, និងបង់ថ្លៃសេវាចុះបញ្ជី។ ដំណើរការនេះចំណាយពេល ៣០ ទៅ ៤៥ ថ្ងៃ។",
         "en": "Submit application with survey documents, undergo property verification, pay registration fees. Processing takes 30-45 days."
       },
       "fees": {
