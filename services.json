@@ -2,126 +2,300 @@
   "services": [
     {
       "id": 1,
-      "title": "Birth Certificate",
-      "description": "Apply for official birth certificate registration",
+      "title": {
+        "km": "សំបុត្រកំណើត",
+        "en": "Birth Certificate"
+      },
+      "description": {
+        "km": "ដាក់ពាក្យសុំកំណត់ត្រាសំបុត្រកំណើតជាផ្លូវការ",
+        "en": "Apply for official birth certificate registration"
+      },
       "icon": "fa-baby",
       "iconColor": "bg-pink-500",
-      "category": "Civil Registration",
-      "location": "Ministry of Interior",
+      "category": {
+        "km": "ការចុះបញ្ជីស៊ីវិល",
+        "en": "Civil Registration"
+      },
+      "location": {
+        "km": "ក្រសួងមហាផ្ទៃ",
+        "en": "Ministry of Interior"
+      },
       "address": "275 Norodom Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Interior+275+Norodom+Boulevard+Phnom+Penh",
       "phone": "+855 23 212 705",
-      "requirements": [
-        "Original birth document from hospital",
-        "Parents' identification documents",
-        "Marriage certificate (if applicable)",
-        "Two passport photos"
-      ],
-      "process": "Visit the civil registration office with required documents. Processing time is typically 3-5 business days.",
-      "fees": "$2 for standard processing, $5 for express processing",
-      "hours": "Monday-Friday: 8:00 AM - 4:00 PM"
+      "requirements": {
+        "km": [
+          "សំបុត្រកំណើតដើមពីមន្ទីរពេទ្យ",
+          "ប័ណ្ណសំគាល់ខ្លួនឪពុកម្តាយ",
+          "សំបុត្រអាពាហ៍ពិពាហ៍ (បើមាន)",
+          "រូបថតអាសាបូរពីរសន្លឹក"
+        ],
+        "en": [
+          "Original birth document from hospital",
+          "Parents' identification documents",
+          "Marriage certificate (if applicable)",
+          "Two passport photos"
+        ]
+      },
+      "process": {
+        "km": "ទៅការិយាល័យចុះបញ្ជីស៊ីវិលជាមួយឯកសារចាំបាច់។ ពេលវេលាដំណើរការធម្មតា ៣-៥ ថ្ងៃធ្វើការ។",
+        "en": "Visit the civil registration office with required documents. Processing time is typically 3-5 business days."
+      },
+      "fees": {
+        "km": "$២ សម្រាប់ដំណើរការធម្មតា, $៥ សម្រាប់ដំណើរការរហ័ស",
+        "en": "$2 for standard processing, $5 for express processing"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសុក្រ: ម៉ោង ៨:០០ ព្រឹក - ម៉ោង ៤:០០ ល្ងាច",
+        "en": "Monday-Friday: 8:00 AM - 4:00 PM"
+      }
     },
     {
       "id": 2,
-      "title": "Passport Application",
-      "description": "Apply for or renew your Cambodian passport",
+      "title": {
+        "km": "ការដាក់ពាក្យសុំលិខិតឆ្លងដែន",
+        "en": "Passport Application"
+      },
+      "description": {
+        "km": "ដាក់ពាក្យសុំ ឬបន្តលិខិតឆ្លងដែនកម្ពុជា",
+        "en": "Apply for or renew your Cambodian passport"
+      },
       "icon": "fa-passport",
       "iconColor": "bg-blue-500",
-      "category": "Immigration Services",
-      "location": "Ministry of Foreign Affairs",
+      "category": {
+        "km": "សេវាកម្មធំតូចចេញចូល",
+        "en": "Immigration Services"
+      },
+      "location": {
+        "km": "ក្រសួងការបរទេស",
+        "en": "Ministry of Foreign Affairs"
+      },
       "address": "161 Sisowath Quay, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Foreign+Affairs+161+Sisowath+Quay+Phnom+Penh",
       "phone": "+855 23 216 944",
-      "requirements": [
-        "Birth certificate",
-        "National ID card",
-        "Two passport photos",
-        "Application form"
-      ],
-      "process": "Complete application form, submit documents, pay fees. Processing time is 15-20 business days for regular service.",
-      "fees": "$45 for 5-year passport, $80 for 10-year passport",
-      "hours": "Monday-Friday: 7:30 AM - 3:30 PM"
+      "requirements": {
+        "km": [
+          "សំបុត្រកំណើត",
+          "អត្តសញ្ញាណប័ណ្ណជាតិ",
+          "រូបថតអាសាបូរពីរសន្លឹក",
+          "ទម្រង់ពាក្យសុំ"
+        ],
+        "en": [
+          "Birth certificate",
+          "National ID card",
+          "Two passport photos",
+          "Application form"
+        ]
+      },
+      "process": {
+        "km": "បំពេញទម្រង់ពាក្យសុំ ដាក់ឯកសារ បង់ថ្លៃសេវា។ ពេលវេលាដំណើរការ ១៥-២០ ថ្ងៃធ្វើការសម្រាប់សេវាធម្មតា។",
+        "en": "Complete application form, submit documents, pay fees. Processing time is 15-20 business days for regular service."
+      },
+      "fees": {
+        "km": "$៤៥ សម្រាប់លិខិតឆ្លងដែន ៥ ឆ្នាំ, $៨០ សម្រាប់លិខិតឆ្លងដែន ១០ ឆ្នាំ",
+        "en": "$45 for 5-year passport, $80 for 10-year passport"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសុក្រ: ម៉ោង ៧:៣០ ព្រឹក - ម៉ោង ៣:៣០ ល្ងាច",
+        "en": "Monday-Friday: 7:30 AM - 3:30 PM"
+      }
     },
     {
       "id": 3,
-      "title": "Business License",
-      "description": "Register your business and obtain operating license",
+      "title": {
+        "km": "អាជ្ញាបណ្ណអាជីវកម្ម",
+        "en": "Business License"
+      },
+      "description": {
+        "km": "ចុះបញ្ជីអាជីវកម្មរបស់អ្នក និងទទួលបានអាជ្ញាបណ្ណប្រតិបត្តិការ",
+        "en": "Register your business and obtain operating license"
+      },
       "icon": "fa-briefcase",
       "iconColor": "bg-green-500",
-      "category": "Business Services",
-      "location": "Ministry of Commerce",
+      "category": {
+        "km": "សេវាកម្មអាជីវកម្ម",
+        "en": "Business Services"
+      },
+      "location": {
+        "km": "ក្រសួងពាណិជ្ជកម្ម",
+        "en": "Ministry of Commerce"
+      },
       "address": "20A Norodom Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Commerce+20A+Norodom+Boulevard+Phnom+Penh",
       "phone": "+855 23 213 956",
-      "requirements": [
-        "Business registration application",
-        "Company memorandum and articles",
-        "Proof of registered address",
-        "Director identification documents"
-      ],
-      "process": "Submit application with required documents, pay registration fees. Approval process takes 7-14 business days.",
-      "fees": "$50 registration fee + $20 annual license fee",
-      "hours": "Monday-Friday: 8:00 AM - 5:00 PM"
+      "requirements": {
+        "km": [
+          "ពាក្យសុំចុះបញ្ជីអាជីវកម្ម",
+          "អនុសារណៈ និងឯកសារបង្កើតក្រុមហ៊ុន",
+          "សម្បុត្របញ្ជាក់អាសយដ្ឋានចុះបញ្ជី",
+          "ឯកសារសំគាល់ខ្លួនអ្នកដឹកនាំ"
+        ],
+        "en": [
+          "Business registration application",
+          "Company memorandum and articles",
+          "Proof of registered address",
+          "Director identification documents"
+        ]
+      },
+      "process": {
+        "km": "ដាក់ពាក្យសុំជាមួយឯកសារចាំបាច់ បង់ថ្លៃចុះបញ្ជី។ ដំណើរការអនុម័តត្រូវការ ៧-១៤ ថ្ងៃធ្វើការ។",
+        "en": "Submit application with required documents, pay registration fees. Approval process takes 7-14 business days."
+      },
+      "fees": {
+        "km": "$៥០ ថ្លៃចុះបញ្ជី + $២០ ថ្លៃអាជ្ញាបណ្ណប្រចាំឆ្នាំ",
+        "en": "$50 registration fee + $20 annual license fee"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសុក្រ: ម៉ោង ៨:០០ ព្រឹក - ម៉ោង ៥:០០ ល្ងាច",
+        "en": "Monday-Friday: 8:00 AM - 5:00 PM"
+      }
     },
     {
       "id": 4,
-      "title": "Driver's License",
-      "description": "Apply for or renew your driving license",
+      "title": {
+        "km": "ប័ណ្ណបើកបរ",
+        "en": "Driver's License"
+      },
+      "description": {
+        "km": "ដាក់ពាក្យសុំ ឬបន្តប័ណ្ណបើកបររបស់អ្នក",
+        "en": "Apply for or renew your driving license"
+      },
       "icon": "fa-car",
       "iconColor": "bg-orange-500",
-      "category": "Transportation",
-      "location": "Department of Public Works and Transport",
+      "category": {
+        "km": "ការដឹកជញ្ជូន",
+        "en": "Transportation"
+      },
+      "location": {
+        "km": "នាយកដ្ឋានសាធារណការ និងដឹកជញ្ជូន",
+        "en": "Department of Public Works and Transport"
+      },
       "address": "106 Norodom Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Department+of+Public+Works+Transport+106+Norodom+Boulevard+Phnom+Penh",
-      "requirements": [
-        "Medical certificate",
-        "National ID card",
-        "Two passport photos",
-        "Driving test results (for new applicants)"
-      ],
-      "process": "Take written and practical driving tests, submit documents, pay fees. License issued same day upon successful completion.",
-      "fees": "$10 for motorcycle license, $25 for car license",
-      "hours": "Monday-Saturday: 7:00 AM - 4:00 PM"
+      "requirements": {
+        "km": [
+          "សម្បុត្រពេទ្យ",
+          "អត្តសញ្ញាណប័ណ្ណជាតិ",
+          "រូបថតអាសាបូរពីរសន្លឹក",
+          "លទ្ធផលប្រឡងបើកបរ (សម្រាប់អ្នកដាក់ពាក្យថ្មី)"
+        ],
+        "en": [
+          "Medical certificate",
+          "National ID card",
+          "Two passport photos",
+          "Driving test results (for new applicants)"
+        ]
+      },
+      "process": {
+        "km": "ប្រឡងសរសេរ និងប្រឡងជាក់ស្តែង ដាក់ឯកសារ បង់ថ្លៃសេវា។ ប័ណ្ណចេញនៅថ្ងៃដដែល បើប្រឡងជាប់។",
+        "en": "Take written and practical driving tests, submit documents, pay fees. License issued same day upon successful completion."
+      },
+      "fees": {
+        "km": "$១០ សម្រាប់ប័ណ្ណម៉ូតូ, $២៥ សម្រាប់ប័ណ្ណឡាន",
+        "en": "$10 for motorcycle license, $25 for car license"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសៅរ៍: ម៉ោង ៧:០០ ព្រឹក - ម៉ោង ៤:០០ ល្ងាច",
+        "en": "Monday-Saturday: 7:00 AM - 4:00 PM"
+      }
     },
     {
       "id": 5,
-      "title": "Marriage Certificate",
-      "description": "Register your marriage and obtain official certificate",
+      "title": {
+        "km": "សំបុត្រអាពាហ៍ពិពាហ៍",
+        "en": "Marriage Certificate"
+      },
+      "description": {
+        "km": "ចុះបញ្ជីអាពាហ៍ពិពាហ៍ និងទទួលបានសំបុត្រជាផ្លូវការ",
+        "en": "Register your marriage and obtain official certificate"
+      },
       "icon": "fa-heart",
       "iconColor": "bg-red-500",
-      "category": "Civil Registration",
-      "location": "Commune Office",
+      "category": {
+        "km": "ការចុះបញ្ជីស៊ីវិល",
+        "en": "Civil Registration"
+      },
+      "location": {
+        "km": "ការិយាល័យឃុំ",
+        "en": "Commune Office"
+      },
       "address": "Local Commune/Sangkat Office",
       "mapsUrl": "https://maps.google.com?q=Commune+Office+Phnom+Penh",
-      "requirements": [
-        "Birth certificates of both parties",
-        "National ID cards",
-        "Certificate of no impediment",
-        "Two witnesses with ID"
-      ],
-      "process": "Both parties must appear with witnesses, complete registration form, pay fees. Certificate issued immediately.",
-      "fees": "$5 registration fee",
-      "hours": "Monday-Friday: 8:00 AM - 11:30 AM, 2:00 PM - 4:30 PM"
+      "requirements": {
+        "km": [
+          "សំបុត្រកំណើតរបស់ភាគីទាំងពីរ",
+          "អត្តសញ្ញាណប័ណ្ណជាតិ",
+          "សំបុត្របញ្ជាក់ការគ្មានឧបសគ្គ",
+          "សាក្សីពីរនាក់ជាមួយប័ណ្ណសំគាល់ខ្លួន"
+        ],
+        "en": [
+          "Birth certificates of both parties",
+          "National ID cards",
+          "Certificate of no impediment",
+          "Two witnesses with ID"
+        ]
+      },
+      "process": {
+        "km": "ភាគីទាំងពីរត្រូវតែមានវត្តមានជាមួយសាក្សី បំពេញទម្រង់ចុះបញ្ជី បង់ថ្លៃសេវា។ សំបុត្រចេញភ្លាមៗ។",
+        "en": "Both parties must appear with witnesses, complete registration form, pay fees. Certificate issued immediately."
+      },
+      "fees": {
+        "km": "$៥ ថ្លៃចុះបញ្ជី",
+        "en": "$5 registration fee"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសុក្រ: ម៉ោង ៨:០០ ព្រឹក - ម៉ោង ១១:៣០ ព្រឹក, ម៉ោង ២:០០ ល្ងាច - ម៉ោង ៤:៣០ ល្ងាច",
+        "en": "Monday-Friday: 8:00 AM - 11:30 AM, 2:00 PM - 4:30 PM"
+      }
     },
     {
       "id": 6,
-      "title": "Property Title",
-      "description": "Register property ownership and obtain land title",
+      "title": {
+        "km": "បាត្រកម្មសិទ្ធិអចលនទ្រព្យ",
+        "en": "Property Title"
+      },
+      "description": {
+        "km": "ចុះបញ្ជីកម្មសិទ្ធិអចលនទ្រព្យ និងទទួលបានបាត្រដីធ្លី",
+        "en": "Register property ownership and obtain land title"
+      },
       "icon": "fa-home",
       "iconColor": "bg-purple-500",
-      "category": "Land Services",
-      "location": "Ministry of Land Management",
+      "category": {
+        "km": "សេវាកម្មដីធ្លី",
+        "en": "Land Services"
+      },
+      "location": {
+        "km": "ក្រសួងរៀបចំទឹកដី នគរូបនីយកម្ម និងសំណង់",
+        "en": "Ministry of Land Management"
+      },
       "address": "47 Preah Monivong Boulevard, Phnom Penh",
       "mapsUrl": "https://maps.google.com?q=Ministry+of+Land+Management+47+Preah+Monivong+Boulevard+Phnom+Penh",
-      "requirements": [
-        "Property survey documents",
-        "Purchase agreement",
-        "Tax clearance certificate",
-        "National ID card"
-      ],
-      "process": "Submit application with survey documents, undergo property verification, pay registration fees. Processing takes 30-45 days.",
-      "fees": "4% of property value + $200 processing fee",
-      "hours": "Monday-Friday: 8:00 AM - 4:00 PM"
+      "requirements": {
+        "km": [
+          "ឯកសារស្ទង់មាត់អចលនទ្រព្យ",
+          "កិច្ចព្រមព្រៀងទិញលក់",
+          "សំបុត្របញ្ជាក់ការបង់ពន្ធ",
+          "អត្តសញ្ញាណប័ណ្ណជាតិ"
+        ],
+        "en": [
+          "Property survey documents",
+          "Purchase agreement",
+          "Tax clearance certificate",
+          "National ID card"
+        ]
+      },
+      "process": {
+        "km": "ដាក់ពាក្យសុំជាមួយឯកសារស្ទង់មាត់ ការផ្ទៀងផ្ទាត់អចលនទ្រព្យ បង់ថ្លៃចុះបញ្ជី។ ដំណើរការត្រូវការ ៣០-៤៥ ថ្ងៃ។",
+        "en": "Submit application with survey documents, undergo property verification, pay registration fees. Processing takes 30-45 days."
+      },
+      "fees": {
+        "km": "៤% នៃតម្លៃអចលនទ្រព្យ + $២០០ ថ្លៃដំណើរការ",
+        "en": "4% of property value + $200 processing fee"
+      },
+      "hours": {
+        "km": "ថ្ងៃច័ន្ទ-ថ្ងៃសុក្រ: ម៉ោង ៨:០០ ព្រឹក - ម៉ោង ៤:០០ ល្ងាច",
+        "en": "Monday-Friday: 8:00 AM - 4:00 PM"
+      }
     }
   ]
 }
