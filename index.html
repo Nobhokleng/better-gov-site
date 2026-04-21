@@ -897,6 +897,7 @@
          * @returns {Array} Localized array or fallback
          */
         function getLocalizedArray(arrayObj) {
+            if (!arrayObj) return [];
             if (Array.isArray(arrayObj)) return arrayObj;
             return arrayObj[currentLanguage] || arrayObj.en || arrayObj.km || [];
         }
