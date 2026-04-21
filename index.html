@@ -379,7 +379,7 @@
 
                 <!-- Copyright (Right) -->
                 <div class="text-sm font-medium" style="color: #6B7280; -webkit-font-smoothing: antialiased;">
-                    <span data-km="&copy;" data-en="&copy;"></span> <span id="year"></span> <span data-km="BetterGov Cambodia. រក្សាសិទ្ធិគ្រប់យ៉ាង។" data-en="BetterGov Cambodia. All rights reserved."></span>
+                    <span data-km="©" data-en="©"></span> <span id="year"></span> <span data-km="BetterGov Cambodia. រក្សាសិទ្ធិគ្រប់យ៉ាង។" data-en="BetterGov Cambodia. All rights reserved."></span>
                 </div>
             </div>
         </div>
@@ -866,7 +866,7 @@
                 if (currentLanguage === 'km' && element.dataset.km) {
                     element.textContent = element.dataset.km;
                 } else if (currentLanguage === 'en' && element.dataset.en) {
-                    element.innerHTML = element.dataset.en; // Use innerHTML for copyright symbol
+                    element.textContent = element.dataset.en; // Fixed: Use textContent for security
                 }
             });
         }
