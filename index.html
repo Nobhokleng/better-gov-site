@@ -515,13 +515,17 @@
                         <i class="fas fa-exclamation-triangle text-red-500 text-4xl mb-4"></i>
                         <h3 class="text-lg font-semibold text-red-800 mb-2">${currentLanguage === 'km' ? 'កំហុសក្នុងការផ្ទុកសេវាកម្ម' : 'Error Loading Services'}</h3>
                         <p class="text-red-600 mb-4">${currentLanguage === 'km' ? 'មិនអាចផ្ទុកទិន្នន័យសេវាកម្មបានទេ។ សូមពិនិត្យមើលថា ឯកសារ services.json មាន និងមានទម្រង់ត្រឹមត្រូវ។' : 'Unable to load service data. Please check that services.json file exists and is properly formatted.'}</p>
-                        <p class="text-sm text-red-500">Error: ${errorMessage}</p>
+                        <p id="error-message-container" class="text-sm text-red-500"></p>
                         <button onclick="loadServices()" class="mt-4 bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors">
                             <i class="fas fa-redo mr-2"></i>${currentLanguage === 'km' ? 'ព្យាយាមម្តងទៀត' : 'Try Again'}
                         </button>
                     </div>
                 </div>
             `;
+            const errorContainer = cachedElements.servicesContainer.querySelector('#error-message-container');
+            if (errorContainer) {
+                errorContainer.textContent = `Error: ${errorMessage}`;
+            }
             cachedElements.loadMoreContainer.style.display = 'none';
         }
 
