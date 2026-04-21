@@ -408,6 +408,17 @@
     <!-- ============================================ -->
     <script>
         // ==================== GLOBAL STATE ====================
+
+        function escapeHtml(unsafe) {
+            if (unsafe == null) return '';
+            return String(unsafe)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
         /**
          * Application state variables
          */
@@ -515,7 +526,7 @@
                         <i class="fas fa-exclamation-triangle text-red-500 text-4xl mb-4"></i>
                         <h3 class="text-lg font-semibold text-red-800 mb-2">${currentLanguage === 'km' ? 'កំហុសក្នុងការផ្ទុកសេវាកម្ម' : 'Error Loading Services'}</h3>
                         <p class="text-red-600 mb-4">${currentLanguage === 'km' ? 'មិនអាចផ្ទុកទិន្នន័យសេវាកម្មបានទេ។ សូមពិនិត្យមើលថា ឯកសារ services.json មាន និងមានទម្រង់ត្រឹមត្រូវ។' : 'Unable to load service data. Please check that services.json file exists and is properly formatted.'}</p>
-                        <p class="text-sm text-red-500">Error: ${errorMessage}</p>
+                        <p class="text-sm text-red-500">Error: ${escapeHtml(errorMessage)}</p>
                         <button onclick="loadServices()" class="mt-4 bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors">
                             <i class="fas fa-redo mr-2"></i>${currentLanguage === 'km' ? 'ព្យាយាមម្តងទៀត' : 'Try Again'}
                         </button>
@@ -650,20 +661,20 @@
                     <div class="service-card bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all cursor-pointer border border-gray-100 hover:border-blue-300"
                          data-service-id="${service.id}">
                         <div class="flex items-start gap-4">
-                            <div class="card-icon ${service.iconColor}">
-                                <i class="fas ${service.icon}"></i>
+                            <div class="card-icon ${escapeHtml(service.iconColor)}">
+                                <i class="fas ${escapeHtml(service.icon)}"></i>
                             </div>
                             <div class="flex-1 min-w-0">
                                 <div class="mb-2">
-                                    <h3 class="font-semibold text-gray-900 text-lg leading-tight">${getLocalizedText(service.title)}</h3>
+                                    <h3 class="font-semibold text-gray-900 text-lg leading-tight">${escapeHtml(getLocalizedText(service.title))}</h3>
                                 </div>
-                                <p class="text-gray-600 text-sm mb-3 line-clamp-2">${getLocalizedText(service.description)}</p>
+                                <p class="text-gray-600 text-sm mb-3 line-clamp-2">${escapeHtml(getLocalizedText(service.description))}</p>
                                 <div class="flex flex-wrap gap-2 mb-3">
                                     <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold" style="background-color: rgba(29, 78, 216, 0.1); color: #1D4ED8;">
-                                        ${getLocalizedText(service.category)}
+                                        ${escapeHtml(getLocalizedText(service.category))}
                                     </span>
                                     <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium" style="background-color: #F3F4F6; color: #374151;">
-                                        <i class="fas fa-building mr-1"></i>${getLocalizedText(service.location)}
+                                        <i class="fas fa-building mr-1"></i>${escapeHtml(getLocalizedText(service.location))}
                                     </span>
                                 </div>
                                 <button class="text-sm font-semibold transition-colors contact-link">
@@ -729,13 +740,13 @@
             const modalContent = cachedElements.modalContent;
             modalContent.innerHTML = `
                 <div class="flex items-center gap-3 mb-4">
-                    <div class="card-icon ${service.iconColor}">
-                        <i class="fas ${service.icon}"></i>
+                    <div class="card-icon ${escapeHtml(service.iconColor)}">
+                        <i class="fas ${escapeHtml(service.icon)}"></i>
                     </div>
                     <div>
-                        <h3 class="font-semibold text-gray-900">${getLocalizedText(service.category)}</h3>
+                        <h3 class="font-semibold text-gray-900">${escapeHtml(getLocalizedText(service.category))}</h3>
                         <p class="text-sm text-gray-600">
-                            <i class="fas fa-building mr-1"></i>${getLocalizedText(service.location)}
+                            <i class="fas fa-building mr-1"></i>${escapeHtml(getLocalizedText(service.location))}
                         </p>
                     </div>
                 </div>
@@ -743,29 +754,29 @@
                 <div class="space-y-4">
                     <div>
                         <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ការពិពណ៌នា' : 'Description'}</h4>
-                        <p class="text-gray-600">${getLocalizedText(service.description)}</p>
+                        <p class="text-gray-600">${escapeHtml(getLocalizedText(service.description))}</p>
                     </div>
 
                     <div>
                         <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ឯកសារត្រូវការ' : 'Required Documents'}</h4>
                         <ul class="list-disc list-inside text-gray-600 space-y-1">
-                            ${getLocalizedArray(service.requirements).map(req => `<li>${req}</li>`).join('')}
+                            ${getLocalizedArray(service.requirements).map(req => `<li>${escapeHtml(req)}</li>`).join('')}
                         </ul>
                     </div>
 
                     <div>
                         <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ដំណើរការ' : 'Process'}</h4>
-                        <p class="text-gray-600">${getLocalizedText(service.process)}</p>
+                        <p class="text-gray-600">${escapeHtml(getLocalizedText(service.process))}</p>
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
                             <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ថ្លៃសេវា' : 'Fees'}</h4>
-                            <p class="text-gray-600">${getLocalizedText(service.fees)}</p>
+                            <p class="text-gray-600">${escapeHtml(getLocalizedText(service.fees))}</p>
                         </div>
                         <div>
                             <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ម៉ោងធ្វើការ' : 'Office Hours'}</h4>
-                            <p class="text-gray-600">${getLocalizedText(service.hours)}</p>
+                            <p class="text-gray-600">${escapeHtml(getLocalizedText(service.hours))}</p>
                         </div>
                     </div>
 
@@ -773,12 +784,12 @@
                         <div>
                             <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'ព័ត៌មានទំនាក់ទំនង' : 'Contact Information'}</h4>
                             <div class="text-gray-600 space-y-2">
-                                <p><i class="fas fa-building mr-2"></i>${getLocalizedText(service.location)}</p>
+                                <p><i class="fas fa-building mr-2"></i>${escapeHtml(getLocalizedText(service.location))}</p>
                                 ${service.phone ? `
                                 <p>
                                     <i class="fas fa-phone mr-2"></i>
-                                    <a href="tel:${service.phone}" class="text-blue-600 hover:text-blue-700 hover:underline transition-colors">
-                                        ${service.phone}
+                                    <a href="tel:${escapeHtml(service.phone)}" class="text-blue-600 hover:text-blue-700 hover:underline transition-colors">
+                                        ${escapeHtml(service.phone)}
                                     </a>
                                 </p>
                                 ` : ''}
@@ -787,8 +798,8 @@
                         <div>
                             <h4 class="font-semibold text-gray-900 mb-2">${currentLanguage === 'km' ? 'អាសយដ្ឋាន' : 'Address'}</h4>
                             <div class="text-gray-600 space-y-2">
-                                <p><i class="fas fa-map-marker-alt mr-2"></i>${service.address}</p>
-                                <a href="${service.mapsUrl}" target="_blank" class="inline-flex items-center text-blue-600 hover:text-blue-700 text-sm font-medium transition-colors">
+                                <p><i class="fas fa-map-marker-alt mr-2"></i>${escapeHtml(service.address)}</p>
+                                <a href="${escapeHtml(service.mapsUrl)}" target="_blank" class="inline-flex items-center text-blue-600 hover:text-blue-700 text-sm font-medium transition-colors">
                                     <i class="fas fa-external-link-alt mr-2"></i>${currentLanguage === 'km' ? 'បើកនៅ Google Maps' : 'Open in Google Maps'}
                                 </a>
                             </div>
