@@ -887,6 +887,7 @@
          * @returns {string} Localized text or fallback
          */
         function getLocalizedText(textObj) {
+            if (!textObj) return "";
             if (typeof textObj === 'string') return textObj;
             return textObj[currentLanguage] || textObj.en || textObj.km || '';
         }
@@ -897,6 +898,7 @@
          * @returns {Array} Localized array or fallback
          */
         function getLocalizedArray(arrayObj) {
+            if (!arrayObj) return [];
             if (Array.isArray(arrayObj)) return arrayObj;
             return arrayObj[currentLanguage] || arrayObj.en || arrayObj.km || [];
         }
