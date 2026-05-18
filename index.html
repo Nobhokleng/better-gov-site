@@ -455,7 +455,8 @@
                 closeModal: document.getElementById('closeModal'),
                 yearElement: document.getElementById('year'),
                 btnKm: document.getElementById('btn-km'),
-                btnEn: document.getElementById('btn-en')
+                btnEn: document.getElementById('btn-en'),
+                translationElements: document.querySelectorAll('[data-km][data-en]')
             };
         }
 
@@ -861,7 +862,7 @@
          */
         function updateLanguageDisplay() {
             // Update all elements with data-km and data-en attributes
-            const elements = document.querySelectorAll('[data-km][data-en]');
+            const elements = cachedElements.translationElements || document.querySelectorAll('[data-km][data-en]');
             elements.forEach(element => {
                 if (currentLanguage === 'km' && element.dataset.km) {
                     element.textContent = element.dataset.km;
