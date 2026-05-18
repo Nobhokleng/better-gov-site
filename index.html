@@ -412,6 +412,7 @@
          * Application state variables
          */
         let services = [];                    // Complete services data from JSON
+        let servicesMap = new Map();           // Fast lookup for services by ID
         let filteredServices = [];           // Services after search filtering
         let currentPage = 0;                 // Current pagination page
         const servicesPerPage = 4;           // Number of services per page
@@ -476,6 +477,8 @@
 
                 const data = await response.json();
                 services = data.services || [];
+                servicesMap = new Map();
+                services.forEach(s => servicesMap.set(s.id, s));
                 filteredServices = [...services];
 
                 // Initialize UI after data is loaded
@@ -721,7 +724,7 @@
          * @param {number} serviceId - ID of the service to display
          */
         function showServiceDetail(serviceId) {
-            const service = services.find(s => s.id === serviceId);
+            const service = servicesMap.get(serviceId);
             if (!service) return;
 
             cachedElements.modalTitle.textContent = getLocalizedText(service.title);
