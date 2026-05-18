@@ -543,6 +543,15 @@
             // Load more button
             cachedElements.loadMoreBtn.addEventListener('click', loadMoreServices);
 
+            // Delegated click event listener for service cards
+            cachedElements.servicesContainer.addEventListener('click', function(e) {
+                const card = e.target.closest('.service-card');
+                if (card) {
+                    const serviceId = parseInt(card.dataset.serviceId);
+                    showServiceDetail(serviceId);
+                }
+            });
+
             // Modal controls
             cachedElements.closeModal.addEventListener('click', closeModal);
             cachedElements.serviceModal.addEventListener('click', function(e) {
@@ -675,13 +684,6 @@
                 `;
             }).join('');
 
-            // Add click event listeners to service cards
-            document.querySelectorAll('.service-card').forEach(card => {
-                card.addEventListener('click', function() {
-                    const serviceId = parseInt(this.dataset.serviceId);
-                    showServiceDetail(serviceId);
-                });
-            });
 
             // Update load more button
             const hasMore = endIndex < filteredServices.length;
