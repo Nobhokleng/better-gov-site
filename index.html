@@ -481,7 +481,6 @@
                 // Initialize UI after data is loaded
                 renderServices();
                 setupEventListeners();
-                hideLoadingState();
 
             } catch (error) {
                 console.error('Error loading services:', error);
@@ -523,13 +522,6 @@
                 </div>
             `;
             cachedElements.loadMoreContainer.style.display = 'none';
-        }
-
-        /**
-         * Hide loading state (called when renderServices() displays content)
-         */
-        function hideLoadingState() {
-            // Loading state is cleared when renderServices() is called
         }
 
         /**
